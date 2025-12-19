@@ -14,12 +14,11 @@ int potenciarecursiva(int b, int e){
 
 int main(){
     int base, exp;
-
     cout<<"Ingrese la base: ";
     cin>>base;
     cout<<endl<<"Ingrese el exponente: ";
     cin>>exp;
-    cout<<"el resultado es: "<<potenciarecursiva(base,exp);
+    cout<<"el resultado es: "<<potenciarecursiva(base,exp)<<endl;
 
 return 0;
 }

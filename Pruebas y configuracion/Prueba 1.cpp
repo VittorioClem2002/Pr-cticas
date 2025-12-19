@@ -4,6 +4,8 @@ using namespace std;
 
 int main(){
     int x=1,i,j;
+    float f;
+    f=3.433443435;
     cout<<"Hi, I'm a simple code\nTesting how your computer is printing your lines"<<endl;
     for (i=0;i<=5;i++){
         if(x%2!=0){
@@ -20,5 +22,6 @@ int main(){
         x+=1;
     }
     x=13;
-    cout<<x%10;
+    cout<<x%10<<endl;
+    cout<<f;
 }

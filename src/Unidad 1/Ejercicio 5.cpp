@@ -30,7 +30,7 @@ int main()
         cout << "reingrese un número, debe ser de 1 dígito: ";
         cin >> base;
     }
-    cout <<"El digito "<<digito<<TvF(base,digito)<<base;
+    cout <<"El digito "<<digito<<TvF(base,digito)<<base<<"\n";
 
     return 0;
 }
